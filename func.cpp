@@ -4,8 +4,6 @@
 // int square (int x){
 //     return x*x;
 // }
-
-
 // int main(){
 //     int c;
 //     cout<<"entr no";
@@ -14,6 +12,7 @@
 //  cout<<square(i)<<endl;
 // }
 // }
+
 
 //ven ran all odd no print
 // #include<bits\stdc++.h>
@@ -32,6 +31,8 @@
 //             cout<<i<<' ';
 //         }
 //     }
+
+
 
 // //area ,poridi aclculate circle
 // #include<bits\stdc++.h>

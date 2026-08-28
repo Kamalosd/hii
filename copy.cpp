@@ -71,35 +71,35 @@
 // }
 
 
-// #include<bits/stdc++.h>
-// using namespace std;
-// class teacher{
-//     public:
-//      string name;
-//      string dept;
-//      string  sub;
-//    float salary;
-// teacher(){
-// dept="ee";
-// }
+#include<bits/stdc++.h>
+using namespace std;
+class teacher{
+    public:
+     string name;
+     string dept;
+     string  sub;
+   float salary;
+teacher(){
+dept="ee";
+}
 
-// teacher(string name,string dept,string sub,float salary){
-//     this ->name=name;
-//     this->dept =dept;
-//     this->sub=sub;
-//     this-> salary=salary;
-// }
-//   void getInfo(){
-//     cout<< "nm "<<name<<endl;
-//     cout<< "sub "<<sub<<endl;
+teacher(string name,string dept,string sub,float salary){
+    this ->name=name;
+    this->dept =dept;
+    this->sub=sub;
+    this-> salary=salary;
+}
+  void getInfo(){
+    cout<< "nm "<<name<<endl;
+    cout<< "sub "<<sub<<endl;
   
-// }
-// };
-// int main(){
-// teacher t1("kam","cs","cpp",23444.9);
-// t1.getInfo();
+}
+};
+int main(){
+teacher t1("kam","cs","cpp",23444.9);
+t1.getInfo();
 
-// }
+}
 
 
 
